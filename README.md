@@ -8,4 +8,4 @@
 - **Interactive 3D Gesture Web App** — Browser-based 3D visual app with hand-tracking interaction.
 - **Smart Event & Schedule Tracker** — Structured layout for tracking dates, milestones, and events.
 - **Hackathon Utility Prototype** — Collaborative team prototype built for practical problem-solving.
--
+
